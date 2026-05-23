@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ledy Grace Mahinay | Sunset Vibrant Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background: #0a0c15;
+    color:#eef2ff;
+    line-height:1.5;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: radial-gradient(circle at 30% 20%, rgba(255, 216, 102, 0.12), rgba(255, 77, 109, 0.08) 60%, rgba(10, 12, 21, 0.95) 90%);
+    pointer-events:none;
+    z-index:-1;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background: rgba(10, 12, 21, 0.75);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255, 141, 66, 0.5);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    padding:18px 24px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:800;
+    background: linear-gradient(135deg, #FFD966, #FF8C42, #FF4D6D);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    letter-spacing:-0.5px;
+    text-shadow: 0 0 8px rgba(255, 77, 109, 0.3);
+}
+
+.nav-links{
+    display:flex;
+    gap:32px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#e2e8f0;
+    font-weight:500;
+    transition:0.2s;
+    font-size:15px;
+    position:relative;
+}
+
+.nav-links a:hover{
+    color:#FFD966;
+    text-shadow: 0 0 4px rgba(255, 216, 102, 0.5);
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:50px;
+    padding:130px 8% 90px;
+    background: linear-gradient(125deg, #0a0c15 0%, #11151f 100%);
+}
+
+.hero-text{
+    flex:1;
+    min-width:300px;
+}
+
+.hero-text h3{
+    color:#FFD966;
+    font-size:22px;
+    letter-spacing:1px;
+    font-weight:500;
+    text-shadow: 0 0 6px rgba(255, 216, 102, 0.4);
+}
+
+.hero-text h1{
+    font-size:64px;
+    margin:12px 0 16px;
+    background: linear-gradient(to right, #FFD966, #FF8C42, #FF4D6D);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    font-weight:800;
+    line-height:1.2;
+    text-shadow: 0 0 12px rgba(255, 77, 109, 0.2);
+}
+
+.hero-text p{
+    color:#cbd5e6;
+    max-width:580px;
+    margin-bottom:36px;
+    font-size:17px;
+}
+
+.hero-btn{
+    display:inline-block;
+    padding:14px 34px;
+    background: linear-gradient(95deg, #FFD966, #FF8C42, #FF4D6D);
+    color:#0a0c15;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:700;
+    transition:0.25s;
+    box-shadow:0 12px 20px -8px rgba(255, 77, 109, 0.5);
+}
+
+.hero-btn:hover{
+    transform:translateY(-4px);
+    background: linear-gradient(95deg, #FFE484, #FFA05E, #FF6B8A);
+    box-shadow:0 20px 28px -10px rgba(255, 141, 66, 0.7);
+}
+
+.hero-image img{
+    width:340px;
+    height:340px;
+    object-fit:cover;
+    border-radius:50%;
+    border:3px solid #FF8C42;
+    box-shadow:0 30px 40px -18px #FF4D6D80, 0 0 0 4px rgba(255, 216, 102, 0.2);
+    transition:0.3s;
+}
+
+section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:44px;
+    margin-bottom:55px;
+    font-weight:700;
+    background: linear-gradient(125deg, #FFD966, #FF8C42, #FF4D6D);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    letter-spacing:-0.3px;
+    text-shadow: 0 0 10px rgba(255, 77, 109, 0.2);
+}
+
+.about-container{
+    display:flex;
+    align-items:center;
+    gap:55px;
+    flex-wrap:wrap;
+    background: rgba(21, 25, 45, 0.5);
+    backdrop-filter:blur(4px);
+    border-radius:48px;
+    padding:35px 40px;
+    border:1px solid rgba(255, 141, 66, 0.4);
+}
+
+.about-image img{
+    width:340px;
+    border-radius:32px;
+    box-shadow:0 20px 30px -10px rgba(0,0,0,0.5);
+    border:2px solid #FF8C42;
+}
+
+.about-text p{
+    color:#e2e8f0;
+    font-size:17px;
+    line-height:1.6;
+    background: rgba(15,18,30,0.6);
+    padding:20px 28px;
+    border-radius:30px;
+    border-left:5px solid #FF4D6D;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+    gap:32px;
+}
+
+.service-card{
+    background:#11151f;
+    border-radius:28px;
+    overflow:hidden;
+    transition:0.3s;
+    border-bottom:3px solid #FF8C42;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    border-bottom-color:#FF4D6D;
+    box-shadow:0 20px 30px -12px rgba(255, 77, 109, 0.5);
+}
+
+.service-card img{
+    width:100%;
+    height:190px;
+    object-fit:cover;
+}
+
+.service-content{
+    padding:26px;
+}
+
+.service-content i{
+    font-size:44px;
+    background: linear-gradient(135deg, #FFD966, #FF8C42, #FF4D6D);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    margin-bottom:14px;
+    display:inline-block;
+}
+
+.service-content h3{
+    font-size:22px;
+    margin-bottom:10px;
+    color:#f0f9ff;
+}
+
+.service-content p{
+    color:#9ca3af;
+    font-size:15px;
+}
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:30px;
+    max-width:1000px;
+    margin:0 auto;
+}
+
+.skill-box{
+    background: linear-gradient(145deg, #0f1322, #090b12);
+    padding:32px 16px;
+    border-radius:40px;
+    text-align:center;
+    transition:0.25s;
+    border:1px solid rgba(255, 141, 66, 0.4);
+    cursor:default;
+}
+
+.skill-box:hover{
+    transform:translateY(-6px);
+    background: linear-gradient(125deg, #1a1f32, #0f1322);
+    border-color:#FF4D6D;
+    box-shadow:0 16px 28px -12px rgba(255, 77, 109, 0.6);
+}
+
+.skill-box i{
+    font-size:52px;
+    background: linear-gradient(115deg, #FFD966, #FF8C42, #FF4D6D);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    margin-bottom:12px;
+}
+
+.skill-box h3{
+    font-size:20px;
+    font-weight:600;
+    color:#cbd5e1;
+    margin-top:8px;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+.project-card{
+    background:#11151f;
+    border-radius:32px;
+    overflow:hidden;
+    transition:0.3s;
+    border:1px solid #2d2a42;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+    border-color:#FF8C42;
+    box-shadow:0 25px 30px -16px rgba(255, 77, 109, 0.5);
+}
+
+.project-card img{
+    width:100%;
+    height:210px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:26px;
+}
+
+.project-content h3{
+    font-size:22px;
+    font-weight:700;
+    color:#FFE4B5;
+}
+
+.project-content p{
+    color:#9ca3af;
+    margin:14px 0 20px;
+    font-size:15px;
+}
+
+.project-btn{
+    display:inline-block;
+    padding:10px 24px;
+    background: linear-gradient(95deg, #FFD966, #FF8C42, #FF4D6D);
+    color:#0a0c15;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:700;
+    font-size:14px;
+    transition:0.2s;
+    cursor: pointer;
+    border: none;
+}
+
+.project-btn:hover{
+    background: linear-gradient(95deg, #FFE484, #FFA05E, #FF6B8A);
+    transform:scale(1.02);
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:30px;
+}
+
+.contact-card{
+    background: rgba(17, 21, 35, 0.85);
+    backdrop-filter: blur(8px);
+    padding:32px 16px;
+    border-radius:40px;
+    text-align:center;
+    transition:0.2s;
+    border:1px solid #2d2a42;
+}
+
+.contact-card:hover{
+    border-color:#FF8C42;
+    background: #1a1e32;
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px -8px rgba(255, 77, 109, 0.4);
+}
+
+.contact-card i{
+    font-size:44px;
+    background: linear-gradient(145deg, #FFD966, #FF8C42, #FF4D6D);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    margin-bottom:14px;
+}
+
+.contact-card a{
+    color:#FFD9A5;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.contact-card a:hover{
+    color:#FFD966;
+    text-decoration:underline;
+}
+
+footer{
+    background:#05070e;
+    text-align:center;
+    padding:32px;
+    color:#6b7280;
+    font-size:14px;
+    border-top:1px solid #2d2a42;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.92);
+    backdrop-filter: blur(10px);
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-content {
+    background: linear-gradient(145deg, #11151f, #0a0c15);
+    margin: auto;
+    padding: 0;
+    width: 90%;
+    max-width: 750px;
+    border-radius: 32px;
+    border: 1px solid rgba(255, 141, 66, 0.7);
+    box-shadow: 0 40px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(255, 77, 109, 0.4);
+    animation: slideUp 0.35s ease;
+    overflow: hidden;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(60px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.modal-image-container {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: #05070e;
+    position: relative;
+}
+
+.modal-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.modal-image:hover {
+    transform: scale(1.02);
+}
+
+.modal-header {
+    padding: 22px 28px 8px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2 {
+    font-size: 26px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #FFD966, #FF8C42, #FF4D6D);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.modal-close {
+    font-size: 36px;
+    font-weight: bold;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: 0.2s;
+    line-height: 1;
+}
+
+.modal-close:hover {
+    color: #FF8C42;
+    transform: scale(1.1);
+}
+
+.modal-body {
+    padding: 20px 28px 16px 28px;
+}
+
+.modal-body p {
+    color: #cbd5e6;
+    line-height: 1.65;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.modal-body .modal-detail {
+    background: rgba(255, 141, 66, 0.12);
+    padding: 16px 20px;
+    border-radius: 20px;
+    border-left: 4px solid #FF8C42;
+    margin-top: 8px;
+}
+
+.modal-body .modal-detail i {
+    color: #FF8C42;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.modal-detail span {
+    color: #FFDFB5;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+.modal-footer {
+    padding: 8px 28px 28px 28px;
+    display: flex;
+    gap: 16px;
+    justify-content: flex-end;
+}
+
+.modal-btn {
+    padding: 10px 28px;
+    background: linear-gradient(95deg, #FFD966, #FF8C42, #FF4D6D);
+    color: #0a0c15;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.2s;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.modal-btn:hover {
+    background: linear-gradient(95deg, #FFE484, #FFA05E, #FF6B8A);
+    transform: scale(1.02);
+}
+
+.modal-btn-secondary {
+    background: transparent;
+    border: 1px solid #FF8C42;
+    color: #FFD966;
+}
+
+.modal-btn-secondary:hover {
+    background: rgba(255, 141, 66, 0.2);
+    transform: scale(1.02);
+    color: #FFE484;
+}
+
+@media(max-width:900px){
+    .hero-text h1{
+        font-size:48px;
+    }
+    .hero-image img{
+        width:270px;
+        height:270px;
+    }
+    .nav-links{
+        gap:18px;
+        font-size:13px;
+    }
+    .section-title{
+        font-size:36px;
+    }
+    .about-image img{
+        width:100%;
+        max-width:300px;
+    }
+}
+
+@media(max-width:550px){
+    .navbar{
+        flex-direction:column;
+        gap:12px;
+    }
+    .hero-text h1{
+        font-size:36px;
+    }
+    .skills-container{
+        grid-template-columns:1fr 1fr;
+    }
+    .modal-content {
+        width: 95%;
+        margin: 20px;
+    }
+    .modal-image-container {
+        height: 200px;
+    }
+    .modal-header h2 {
+        font-size: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">✦ LGM</div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h3>Hello, I'm</h3>
+        <h1>Ledy Grace Mahinay</h1>
+        <p>
+            Web Designer & Creative Virtual Assistant — I build modern websites, design stunning graphics, 
+            and streamline digital tasks. Let's bring your brand to life with smart design and dedicated support.
+        </p>
+        <a href="#contact" class="hero-btn">Work With Me →</a>
+    </div>
+    <div class="hero-image">
+        <img src="2x2.png" alt="Ledy Grace Mahinay">
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+ 
+        <div class="about-text">
+            <p>
+                🌟 I'm Ledy Grace — a passionate freelancer specialized in Web Design, WordPress management, 
+                Canva graphics, and Virtual Assistance. My mission is to help entrepreneurs and businesses 
+                build a strong digital presence through modern design and organized systems. I combine 
+                creativity with efficiency, ensuring your projects look amazing and run smoothly.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title">My Services</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1200&auto=format&fit=crop" alt="web design">
+            <div class="service-content">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Web Design</h3>
+                <p>Custom responsive websites, modern UI, and engaging layouts that convert visitors.</p>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1200&auto=format&fit=crop" alt="wordpress">
+            <div class="service-content">
+                <i class="fab fa-wordpress"></i>
+                <h3>WordPress Management</h3>
+                <p>Full website edits, theme setup, content updates, and maintenance for WP sites.</p>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=1200&auto=format&fit=crop" alt="canva graphics">
+            <div class="service-content">
+                <i class="fas fa-palette"></i>
+                <h3>Canva Graphics</h3>
+                <p>Eye-catching social media visuals, presentations, brand kits & marketing assets.</p>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1200&auto=format&fit=crop" alt="virtual assistance">
+            <div class="service-content">
+                <i class="fas fa-headset"></i>
+                <h3>Virtual Assistance</h3>
+                <p>Email management, scheduling, data entry, and admin support for busy teams.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Core Skills</h2>
+    <div class="skills-container">
+        <div class="skill-box">
+            <i class="fab fa-figma"></i>
+            <h3>Web Design & UI</h3>
+        </div>
+        <div class="skill-box">
+            <i class="fab fa-wordpress"></i>
+            <h3>WordPress</h3>
+        </div>
+        <div class="skill-box">
+            <i class="fas fa-paintbrush-pencil"></i>
+            <h3>Canva Graphics</h3>
+        </div>
+        <div class="skill-box">
+            <i class="fas fa-tasks"></i>
+            <h3>Virtual Assistance</h3>
+        </div>
+        <div class="skill-box">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Responsive Design</h3>
+        </div>
+        <div class="skill-box">
+            <i class="fas fa-envelope-open-text"></i>
+            <h3>Email & Admin Mgmt</h3>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured Work</h2>
+    <div class="projects-grid">
+        <div class="project-card" data-project="startup" data-img="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1200&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1200&auto=format&fit=crop" alt="startup landing page">
+            <div class="project-content">
+                <h3>Startup Landing Page</h3>
+                <p>Fully responsive web design project built with modern UI principles. Showcases my Web Design & responsive skills — tailored for a tech startup.</p>
+                <button class="project-btn view-project-btn">View Project →</button>
+            </div>
+        </div>
+        <div class="project-card" data-project="wordpress" data-img="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1200&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1200&auto=format&fit=crop" alt="wordpress blog theme">
+            <div class="project-content">
+                <h3>WordPress Blog Suite</h3>
+                <p>Complete WordPress management & customization: theme setup, content migration, and plugin optimization. Highlights my WordPress expertise.</p>
+                <button class="project-btn view-project-btn">View Project →</button>
+            </div>
+        </div>
+        <div class="project-card" data-project="canva" data-img="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=1200&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=1200&auto=format&fit=crop" alt="canva social kit">
+            <div class="project-content">
+                <h3>Canva Social Media Kit</h3>
+                <p>20+ custom Canva graphics for Instagram & Facebook — brand identity, posts, and stories. Proves my Canva Graphics talent for marketing.</p>
+                <button class="project-btn view-project-btn">View Project →</button>
+            </div>
+        </div>
+        <div class="project-card" data-project="va" data-img="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1200&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1200&auto=format&fit=crop" alt="virtual assistant dashboard">
+            <div class="project-content">
+                <h3>VA Admin System</h3>
+                <p>Email & calendar management workflow, client scheduling automation. Showcases my Virtual Assistance & admin management skills.</p>
+                <button class="project-btn view-project-btn">View Project →</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="projectModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-image-container">
+            <img id="modalImage" class="modal-image" src="" alt="Project preview">
+        </div>
+        <div class="modal-header">
+            <h2 id="modalTitle">Project Title</h2>
+            <span class="modal-close">&times;</span>
+        </div>
+        <div class="modal-body">
+            <p id="modalDescription">Project description will appear here.</p>
+            <div class="modal-detail">
+                <i class="fas fa-code"></i> <span id="modalTech">Technologies & tools used</span>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="modal-btn modal-btn-secondary" id="modalCloseFooter">Close</button>
+            <a href="#" class="modal-btn" id="modalLiveLink">Live Preview →</a>
+        </div>
+    </div>
+</div>
+
+<section id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <div class="contact-container">
+        <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <p>ledygrace@email.com</p>
+        </div>
+        <div class="contact-card">
+            <i class="fas fa-phone-alt"></i>
+            <h3>Phone</h3>
+            <p>+63 912 345 6789</p>
+        </div>
+        <div class="contact-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Location</h3>
+            <p>Tandag City, Philippines</p>
+        </div>
+        <div class="contact-card">
+            <i class="fab fa-facebook"></i>
+            <h3>Facebook</h3>
+            <a href="#">fb.com/ledygrace</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Ledy Grace Mahinai | Designed with creativity & purpose. ✨
+</footer>
+
+<script>
+const projectData = {
+    startup: {
+        title: "Startup Landing Page",
+        description: "A fully responsive, modern landing page designed for a tech startup. The project includes smooth animations, optimized performance, and a conversion-focused layout. Built with HTML5, CSS3, and JavaScript, this design demonstrates my ability to create engaging web experiences that drive user action and generate leads effectively.",
+        techStack: "HTML5, CSS3, JavaScript, Responsive Grid/Flexbox, Modern UI Principles, Cross-browser compatibility",
+        liveLink: "#",
+        image: "https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=1200&auto=format&fit=crop"
+    },
+    wordpress: {
+        title: "WordPress Blog Suite",
+        description: "Complete WordPress management & customization project. I handled theme setup, child theme customization, content migration, SEO optimization, and plugin configuration. The result is a fast, secure, and easy-to-manage blog platform tailored for content creators and businesses looking to scale their online presence.",
+        techStack: "WordPress, PHP, Elementor, Yoast SEO, Custom Post Types, WooCommerce integration, Advanced Custom Fields",
+        liveLink: "#",
+        image: "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1200&auto=format&fit=crop"
+    },
+    canva: {
+        title: "Canva Social Media Kit",
+        description: "A comprehensive social media branding package including 20+ custom Canva templates for Instagram, Facebook, and LinkedIn. The kit features cohesive color schemes, modern typography, and versatile layouts for posts, stories, and ads — empowering brands to maintain visual consistency effortlessly across all platforms.",
+        techStack: "Canva Pro, Brand Identity Design, Social Media Strategy, Template Design, Color Theory, Typography",
+        liveLink: "#",
+        image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=1200&auto=format&fit=crop"
+    },
+    va: {
+        title: "VA Admin System",
+        description: "An organized virtual assistance workflow system that streamlined email management, calendar scheduling, and client communication for a busy entrepreneur. The system includes automated templates, priority tagging, and efficient task delegation protocols that saved 15+ hours per week, boosting overall productivity.",
+        techStack: "Google Workspace, Calendly, Trello, CRM Tools, Email Automation, Task Management, Asana, Slack Integration",
+        liveLink: "#",
+        image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1200&auto=format&fit=crop"
+    }
+};
+
+const modal = document.getElementById("projectModal");
+const modalImage = document.getElementById("modalImage");
+const modalTitle = document.getElementById("modalTitle");
+const modalDescription = document.getElementById("modalDescription");
+const modalTech = document.getElementById("modalTech");
+const modalLiveLink = document.getElementById("modalLiveLink");
+const closeButtons = document.querySelectorAll(".modal-close, #modalCloseFooter");
+
+function openModal(projectId) {
+    const project = projectData[projectId];
+    if (project) {
+        modalTitle.textContent = project.title;
+        modalDescription.textContent = project.description;
+        modalTech.textContent = project.techStack;
+        modalLiveLink.href = project.liveLink;
+        modalImage.src = project.image;
+        modalImage.alt = project.title;
+        modal.style.display = "flex";
+        document.body.style.overflow = "hidden";
+    }
+}
+
+function closeModal() {
+    modal.style.display = "none";
+    document.body.style.overflow = "auto";
+}
+
+document.querySelectorAll(".view-project-btn").forEach(btn => {
+    btn.addEventListener("click", function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const projectCard = this.closest(".project-card");
+        if (projectCard) {
+            let projectId = projectCard.getAttribute("data-project");
+            if (projectId && projectData[projectId]) {
+                openModal(projectId);
+            } else {
+                const titleElem = projectCard.querySelector("h3");
+                if (titleElem) {
+                    const titleText = titleElem.innerText;
+                    if (titleText.includes("Startup")) openModal("startup");
+                    else if (titleText.includes("WordPress")) openModal("wordpress");
+                    else if (titleText.includes("Canva")) openModal("canva");
+                    else if (titleText.includes("VA")) openModal("va");
+                    else openModal("startup");
+                } else {
+                    openModal("startup");
+                }
+            }
+        }
+    });
+});
+
+closeButtons.forEach(btn => {
+    btn.addEventListener("click", closeModal);
+});
+
+window.addEventListener("click", function(e) {
+    if (e.target === modal) {
+        closeModal();
+    }
+});
+
+
+document.addEventListener("keydown", function(e) {
+    if (e.key === "Escape" && modal.style.display === "flex") {
+        closeModal();
+    }
+});
+</script>
+
+</body>
+</html>
